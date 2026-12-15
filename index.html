@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruang Angka | Belajar Akuntansi, Pajak, dan Excel</title>
+  <meta name="description" content="Kelas singkat akuntansi, perpajakan, dan Excel yang bisa dibuka di browser. Ada kuis yang langsung dicek, progres tersimpan, dan sertifikat.">
+  <meta name="theme-color" content="#162036">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span data-brand>Ruang Angka</span></a>
+      <nav class="nav" aria-label="Menu utama">
+        <a href="#kelas">Kelas</a>
+        <a href="#akses">Gratis dan premium</a>
+        <span id="premium-slot"></span>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div>
+          <h1>Belajar akuntansi, pajak, dan Excel dari soal kerja yang sebenarnya.</h1>
+          <p class="lead">Materi singkat, kuis yang langsung dicek, dan sertifikat setelah semua materi selesai. Bisa dibuka lewat HP maupun laptop, progres tersimpan di browser kamu.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#kelas">Pilih kelas</a>
+            <button class="btn btn-ghost" type="button" data-premium>Buka materi premium</button>
+          </div>
+          <p class="note">Dua materi pertama di setiap kelas terbuka gratis, tanpa daftar.</p>
+        </div>
+
+        <div class="journal" aria-labelledby="journal-title">
+          <div class="journal-head"><h2 id="journal-title">Coba satu jurnal sekarang</h2></div>
+          <div class="journal-body">
+            <p class="tx">5 Desember: membayar sewa kantor Rp2.000.000 secara tunai. Akun mana yang didebit, dan mana yang dikredit?</p>
+            <div class="jrow cols"><span>Akun</span><span class="num">Debit</span><span class="num">Kredit</span></div>
+            <div class="jrow">
+              <select id="j-debit" aria-label="Akun yang didebit">
+                <option value="">Pilih akun</option>
+                <option>Kas</option><option>Beban Sewa</option><option>Perlengkapan</option><option>Utang Usaha</option><option>Pendapatan Jasa</option>
+              </select>
+              <span class="num">2.000.000</span><span class="num"></span>
+            </div>
+            <div class="jrow indent">
+              <select id="j-kredit" aria-label="Akun yang dikredit">
+                <option value="">Pilih akun</option>
+                <option>Kas</option><option>Beban Sewa</option><option>Perlengkapan</option><option>Utang Usaha</option><option>Pendapatan Jasa</option>
+              </select>
+              <span class="num"></span><span class="num">2.000.000</span>
+            </div>
+            <div class="journal-actions">
+              <button class="btn btn-small" type="button" id="j-check">Periksa jurnal</button>
+              <button class="btn btn-small btn-ghost" type="button" id="j-reset">Ulangi</button>
+            </div>
+            <div class="feedback" id="j-feedback" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+
+      <section id="kelas" aria-labelledby="kelas-title">
+        <div class="section-head">
+          <h2 id="kelas-title">Pilih kelas</h2>
+          <p>Setiap kelas berisi materi pendek yang diakhiri kuis. Lulus kuis berarti materi dihitung selesai.</p>
+        </div>
+        <div class="rows" id="course-list"></div>
+      </section>
+
+      <section aria-labelledby="cara-title">
+        <div class="section-head"><h2 id="cara-title">Cara belajarnya</h2></div>
+        <div class="steps">
+          <div><h3>Baca materi pendek</h3><p>Satu materi cukup dibaca beberapa menit, lengkap dengan contoh angka dan rumus.</p></div>
+          <div><h3>Jawab kuis</h3><p>Jawaban dicek saat itu juga, disertai penjelasan kenapa benar atau salah.</p></div>
+          <div><h3>Ambil sertifikat</h3><p>Setelah semua materi dalam satu kelas selesai, sertifikat bisa dibuat dan diunduh.</p></div>
+        </div>
+      </section>
+
+      <section id="akses" aria-labelledby="akses-title">
+        <div class="section-head">
+          <h2 id="akses-title">Gratis dan premium</h2>
+          <p>Mulai dari materi gratis. Kalau cocok, buka semua materi dalam satu akses.</p>
+        </div>
+        <div class="compare">
+          <div>
+            <h3>Gratis</h3>
+            <ul>
+              <li>Dua materi pertama di setiap kelas</li>
+              <li>Kuis dengan penjelasan jawaban</li>
+              <li>Progres belajar tersimpan di browser</li>
+            </ul>
+            <a class="btn btn-ghost" href="#kelas">Mulai belajar</a>
+          </div>
+          <div class="premium">
+            <h3>Premium</h3>
+            <ul>
+              <li>Seluruh materi di tiga kelas</li>
+              <li>Sertifikat penyelesaian per kelas</li>
+              <li>Pembaruan materi saat aturan berubah</li>
+            </ul>
+            <button class="btn" type="button" data-premium>Beli atau masukkan kode</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="year"></span> <span data-brand>Ruang Angka</span></span>
+      <a id="wa-help" href="#">Butuh bantuan? Hubungi lewat WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="data-finance.js"></script>
+  <script src="data-pajak.js"></script>
+  <script src="data-excel.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

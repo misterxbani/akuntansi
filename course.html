@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelas | Ruang Angka</title>
+  <meta name="theme-color" content="#162036">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="course">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span data-brand>Ruang Angka</span></a>
+      <nav class="nav" aria-label="Menu utama">
+        <a href="index.html#kelas">Semua kelas</a>
+        <span id="premium-slot"></span>
+      </nav>
+    </header>
+
+    <main id="course-main">
+      <div class="course-head">
+        <h1 id="c-title">Memuat kelas</h1>
+        <p id="c-summary"></p>
+        <div class="progress-line">
+          <span id="p-text"></span>
+          <div class="bar" id="p-bar" role="progressbar" aria-valuemin="0" aria-valuenow="0" aria-label="Progres kelas"><span id="p-fill"></span></div>
+        </div>
+      </div>
+
+      <div class="layout">
+        <aside class="side" aria-label="Daftar materi">
+          <h2>Daftar materi</h2>
+          <ol id="lesson-list"></ol>
+        </aside>
+        <article class="lesson" id="lesson" tabindex="-1"></article>
+      </div>
+
+      <section class="cert" id="cert" aria-labelledby="cert-title">
+        <h2 id="cert-title">Sertifikat</h2>
+        <p id="cert-status"></p>
+        <form id="cert-form" class="hidden">
+          <label>Nama di sertifikat
+            <input type="text" id="cert-name" maxlength="60" autocomplete="name">
+          </label>
+          <button class="btn" type="submit">Buat sertifikat</button>
+        </form>
+        <canvas id="cert-canvas" class="hidden" role="img" aria-label="Pratinjau sertifikat"></canvas>
+        <p><a class="btn btn-ghost hidden" id="cert-dl" href="#">Unduh sertifikat (PNG)</a></p>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="year"></span> <span data-brand>Ruang Angka</span></span>
+      <a id="wa-help" href="#">Butuh bantuan? Hubungi lewat WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="data-finance.js"></script>
+  <script src="data-pajak.js"></script>
+  <script src="data-excel.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
